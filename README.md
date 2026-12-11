@@ -7,13 +7,14 @@ Question answering over local documents, using only free and open-source tools.
 ## Status
 - [x] Load and chunk documents
 - [x] Embed and index with FAISS
-- [ ] Answer questions with a local LLM
+- [x] Answer questions with a local LLM
 - [ ] FastAPI service
 - [ ] Evaluation: relevance and latency
 
 ## Use
     uv run python -m rag.index build <folder-of-txt-or-md>
     uv run python -m rag.index search "your question"
+    uv run python -m rag.answer "your question"   # needs: ollama pull qwen2.5:3b
 
 ## Test
     uv run python -m unittest
