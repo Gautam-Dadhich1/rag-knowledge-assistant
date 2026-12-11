@@ -5,6 +5,7 @@
 """
 
 import argparse
+import sys
 from pathlib import Path
 
 from langchain_community.vectorstores import FAISS
@@ -29,25 +30,40 @@ def default_embeddings() -> Embeddings:
     )
 
 
+def limit_faiss_threads() -> None:
+    """Avoid a macOS crash when PyTorch and FAISS (each with its own OpenMP) are both loaded.
+
+    FAISS must be imported after the embedding model and kept single-threaded.
+    """
+    if "torch" in sys.modules:
+        import faiss
+
+        faiss.omp_set_num_threads(1)
+
+
 def build_index(chunks: list[Chunk], embeddings: Embeddings) -> FAISS:
     if not chunks:
         raise ValueError("no .txt or .md content to index")
-    return FAISS.from_texts(
+    store = FAISS.from_texts(
         [c.text for c in chunks],
         embeddings,
         metadatas=[{"source": c.source, "chunk": c.index} for c in chunks],
         distance_strategy=DistanceStrategy.MAX_INNER_PRODUCT,
     )
+    limit_faiss_threads()
+    return store
 
 
 def load_index(path: Path, embeddings: Embeddings) -> FAISS:
     # The docstore is a pickle: only load indexes this project built itself.
-    return FAISS.load_local(
+    store = FAISS.load_local(
         str(path),
         embeddings,
         allow_dangerous_deserialization=True,
         distance_strategy=DistanceStrategy.MAX_INNER_PRODUCT,
     )
+    limit_faiss_threads()
+    return store
 
 
 def main() -> None:

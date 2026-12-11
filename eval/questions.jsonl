@@ -1,0 +1,30 @@
+{"question": "Which function runs several awaitables concurrently and returns their results in order?", "sources": ["library/asyncio-task.txt"], "keywords": ["gather"]}
+{"question": "Which dict subclass supplies a default value for missing keys by calling a factory function?", "sources": ["library/collections.txt"], "keywords": ["defaultdict"]}
+{"question": "Which decorator caches a function's results with a maximum cache size?", "sources": ["library/functools.txt"], "keywords": ["lru_cache"]}
+{"question": "How can I push an item onto a heap and keep the smallest element first?", "sources": ["library/heapq.txt"], "keywords": ["heappush"]}
+{"question": "Which function finds the insertion point to keep a list sorted?", "sources": ["library/bisect.txt"], "keywords": ["bisect"]}
+{"question": "Which function returns all r-length combinations of an iterable?", "sources": ["library/itertools.txt"], "keywords": ["combinations"]}
+{"question": "How do I serialize a Python object to a JSON formatted string?", "sources": ["library/json.txt"], "keywords": ["dumps"]}
+{"question": "Which pathlib method returns the whole contents of a file as a string?", "sources": ["library/pathlib.txt"], "keywords": ["read_text"]}
+{"question": "How do I run an external command and capture its output?", "sources": ["library/subprocess.txt"], "keywords": ["subprocess.run", "run("]}
+{"question": "Which class runs callables in a pool of worker processes?", "sources": ["library/concurrent.futures.txt"], "keywords": ["ProcessPoolExecutor"]}
+{"question": "Which synchronization primitive limits how many threads can access a resource at once?", "sources": ["library/threading.txt"], "keywords": ["Semaphore"]}
+{"question": "Which queue class is safe for producer and consumer threads?", "sources": ["library/queue.txt"], "keywords": ["Queue"]}
+{"question": "How can I generate a cryptographically secure random token?", "sources": ["library/secrets.txt"], "keywords": ["token_"]}
+{"question": "Which function computes a SHA-256 hash of data?", "sources": ["library/hashlib.txt"], "keywords": ["sha256"]}
+{"question": "Which decorator automatically generates an __init__ method from class annotations?", "sources": ["library/dataclasses.txt"], "keywords": ["dataclass"]}
+{"question": "How do I define a set of named constant values as a class?", "sources": ["library/enum.txt"], "keywords": ["Enum"]}
+{"question": "Which module parses command line arguments and generates help messages?", "sources": ["library/argparse.txt"], "keywords": ["argparse"]}
+{"question": "How do I open a connection to a SQLite database file?", "sources": ["library/sqlite3.txt"], "keywords": ["connect"]}
+{"question": "Which function copies an object together with all nested objects?", "sources": ["library/copy.txt"], "keywords": ["deepcopy"]}
+{"question": "How do I measure the execution time of a small code snippet?", "sources": ["library/timeit.txt"], "keywords": ["timeit"]}
+{"question": "Which function creates a temporary directory that is removed automatically?", "sources": ["library/tempfile.txt"], "keywords": ["TemporaryDirectory"]}
+{"question": "How do I recursively copy a whole directory tree?", "sources": ["library/shutil.txt"], "keywords": ["copytree"]}
+{"question": "Which regular expression function returns all non-overlapping matches as a list?", "sources": ["library/re.txt"], "keywords": ["findall"]}
+{"question": "How do I attach a time zone from the IANA database to a datetime?", "sources": ["library/zoneinfo.txt"], "keywords": ["ZoneInfo"]}
+{"question": "Which context manager ignores a specified exception?", "sources": ["library/contextlib.txt"], "keywords": ["suppress"]}
+{"question": "How do I compare two sequences and get the differences in unified format?", "sources": ["library/difflib.txt"], "keywords": ["unified_diff"]}
+{"question": "Which statement is used to return values lazily from a function one at a time?", "sources": ["reference/simple_stmts.txt", "reference/expressions.txt", "tutorial/classes.txt"], "keywords": ["yield"]}
+{"question": "What happens to a default argument value that is a mutable list across function calls?", "sources": ["tutorial/controlflow.txt", "reference/compound_stmts.txt"], "keywords": ["shared", "once", "same", "accumulat"]}
+{"question": "How do I create a virtual environment?", "sources": ["library/venv.txt", "tutorial/venv.txt"], "keywords": ["venv"]}
+{"question": "How do I write a unit test class and assert that two values are equal?", "sources": ["library/unittest.txt"], "keywords": ["assertEqual"]}

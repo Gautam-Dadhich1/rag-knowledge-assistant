@@ -11,7 +11,7 @@ from collections.abc import Callable
 
 from langchain_community.vectorstores import FAISS
 
-from rag.index import INDEX_DIR, default_embeddings, load_index
+from rag.index import INDEX_DIR, default_embeddings, limit_faiss_threads, load_index
 
 MODEL = "qwen2.5:3b"
 OLLAMA_URL = "http://localhost:11434/api/generate"
@@ -42,6 +42,7 @@ def answer(
     question: str, store: FAISS, generate: Callable[[str], str] = ollama_generate, k: int = 4
 ) -> tuple[str, list[str]]:
     """Return the model's answer and the sources it was shown."""
+    limit_faiss_threads()  # OpenMP's setting is per thread, and the API uses worker threads
     docs = store.similarity_search(question, k=k)
     context = "\n\n".join(f"[{d.metadata['source']}]\n{d.page_content}" for d in docs)
     sources = list(dict.fromkeys(d.metadata["source"] for d in docs))

@@ -1,0 +1,195 @@
+{
+  "summary": {
+    "questions": 30,
+    "k": 4,
+    "hit_at_1": 0.8,
+    "hit_at_4": 0.9666666666666667,
+    "mrr": 0.8722222222222222,
+    "median_search_ms": 519.667104119435,
+    "keyword_correct": 0.7666666666666667,
+    "median_answer_s": 7.890184458578005,
+    "chunks": 11055
+  },
+  "rows": [
+    {
+      "question": "Which function runs several awaitables concurrently and returns their results in order?",
+      "rank": 1,
+      "correct": true,
+      "answer": "The function that runs several awaitables concurrently and returns their results in order is `asyncio.gather()`."
+    },
+    {
+      "question": "Which dict subclass supplies a default value for missing keys by calling a factory function?",
+      "rank": 1,
+      "correct": true,
+      "answer": "The \"defaultdict\" subclass supplies a default value for missing keys by calling a factory function, which is initialized from the first argument to the constructor or set to \"None\" if absent."
+    },
+    {
+      "question": "Which decorator caches a function's results with a maximum cache size?",
+      "rank": 1,
+      "correct": true,
+      "answer": "The decorator that caches a function's results with a maximum cache size is `@functools.lru_cache`."
+    },
+    {
+      "question": "How can I push an item onto a heap and keep the smallest element first?",
+      "rank": 1,
+      "correct": true,
+      "answer": "To push an item onto a heap and keep the smallest element first, you should use the `heapq.heappush` function, as it maintains the min-heap invariant by default."
+    },
+    {
+      "question": "Which function finds the insertion point to keep a list sorted?",
+      "rank": 1,
+      "correct": true,
+      "answer": "The function that finds the insertion point to keep a list sorted is `bisect_left`. This function is used to locate the position where a new element can be inserted into a list to maintain sorted order."
+    },
+    {
+      "question": "Which function returns all r-length combinations of an iterable?",
+      "rank": 1,
+      "correct": true,
+      "answer": "The function that returns all r-length combinations of an iterable is `itertools.combinations_with_replacement` when `r` is specified, or `itertools.permutations` when `r` is not specified or is `None`."
+    },
+    {
+      "question": "How do I serialize a Python object to a JSON formatted string?",
+      "rank": 1,
+      "correct": true,
+      "answer": "To serialize a Python object to a JSON formatted string, you can use the `json.dumps()` function. This function takes the Python object as the first argument and optionally accepts parameters such as `separators`, `indent`, `sort_keys`, and a `default` function for custom serialization. For example, to serialize a complex number, you can use a custom `default` function as shown in the provided context."
+    },
+    {
+      "question": "Which pathlib method returns the whole contents of a file as a string?",
+      "rank": 1,
+      "correct": true,
+      "answer": "I don't know.\n\nThe provided context does not contain a method that returns the whole contents of a file as a string. The context mentions methods like `read_text()` and `read_bytes()`, but no method that directly returns the contents as a string."
+    },
+    {
+      "question": "How do I run an external command and capture its output?",
+      "rank": 1,
+      "correct": false,
+      "answer": "To run an external command and capture its output, you can use the `subprocess.check_output` function from the `subprocess` module. This function runs the command and returns its output. If the command returns a non-zero exit status, a `CalledProcessError` is raised, which contains the return code in the `returncode` attribute and the output in the `output` attribute."
+    },
+    {
+      "question": "Which class runs callables in a pool of worker processes?",
+      "rank": 2,
+      "correct": false,
+      "answer": "The \"Pool\" class runs callables in a pool of worker processes."
+    },
+    {
+      "question": "Which synchronization primitive limits how many threads can access a resource at once?",
+      "rank": 1,
+      "correct": true,
+      "answer": "A \"Semaphore\" primitive limits how many threads can access a resource at once. In contrast, \"BoundedSemaphore\" is a limited version of \"Semaphore\" that has an upper limit on the number of permits."
+    },
+    {
+      "question": "Which queue class is safe for producer and consumer threads?",
+      "rank": 3,
+      "correct": true,
+      "answer": "The queue class that is safe for producer and consumer threads is \"Queue\" from the \"queue\" module."
+    },
+    {
+      "question": "How can I generate a cryptographically secure random token?",
+      "rank": 1,
+      "correct": true,
+      "answer": "To generate a cryptographically secure random token, you can use the `secrets.token_bytes()` function, which returns a random byte string. For example, to generate a 16-byte token, you would use `secrets.token_bytes(16)`."
+    },
+    {
+      "question": "Which function computes a SHA-256 hash of data?",
+      "rank": 1,
+      "correct": true,
+      "answer": "The function that computes a SHA-256 hash of data is `hashlib.sha256([data, ]*, usedforsecurity=True)`."
+    },
+    {
+      "question": "Which decorator automatically generates an __init__ method from class annotations?",
+      "rank": 2,
+      "correct": true,
+      "answer": "The @dataclass decorator automatically generates an __init__ method from class annotations."
+    },
+    {
+      "question": "How do I define a set of named constant values as a class?",
+      "rank": null,
+      "correct": false,
+      "answer": "I don't know."
+    },
+    {
+      "question": "Which module parses command line arguments and generates help messages?",
+      "rank": 1,
+      "correct": true,
+      "answer": "The module that parses command line arguments and generates help messages is `argparse`."
+    },
+    {
+      "question": "How do I open a connection to a SQLite database file?",
+      "rank": 1,
+      "correct": true,
+      "answer": "To open a connection to a SQLite database file, you can use the `sqlite3.connect()` function with the path to the database file as the argument. For example, to open a connection to a file named \"tutorial.db\", you would use `sqlite3.connect(\"tutorial.db\")`. If you want to open a database in read-only mode, you can specify the \"mode=ro\" parameter, like `sqlite3.connect(\"file:tutorial.db?mode=ro\", uri=True)`."
+    },
+    {
+      "question": "Which function copies an object together with all nested objects?",
+      "rank": 2,
+      "correct": true,
+      "answer": "The function that copies an object together with all nested objects is `copy.deepcopy()`."
+    },
+    {
+      "question": "How do I measure the execution time of a small code snippet?",
+      "rank": 1,
+      "correct": true,
+      "answer": "To measure the execution time of a small code snippet, you can use the \"timeit\" module, which provides both a command-line interface and a callable interface. You can specify how many times to call the \"timeit()\" function and the number of times to repeat the timing loop to get a more accurate measurement. The result includes the repetition count, which tells you how many times the timing loop was repeated, and the time the statement body took on average within the best repetition of the timing loop."
+    },
+    {
+      "question": "Which function creates a temporary directory that is removed automatically?",
+      "rank": 1,
+      "correct": true,
+      "answer": "The function `tempfile.TemporaryDirectory` creates a temporary directory that is removed automatically when the object is destroyed (i.e., when the object is garbage collected, the object's `remove()` method is called, or the program exits)."
+    },
+    {
+      "question": "How do I recursively copy a whole directory tree?",
+      "rank": 1,
+      "correct": true,
+      "answer": "To recursively copy a whole directory tree, you can use the `shutil.copytree()` function, which creates a copy of the directory tree rooted at `src` to a directory named `dst`. Intermediate directories needed to contain `dst` will also be created by default. The function uses `copy2()` for individual files and `copystat()` for directories, preserving permissions and times."
+    },
+    {
+      "question": "Which regular expression function returns all non-overlapping matches as a list?",
+      "rank": 3,
+      "correct": false,
+      "answer": "re.finditer(pattern, string, flags=0) returns all non-overlapping matches as an iterator yielding \"Match\" objects, which can be converted to a list."
+    },
+    {
+      "question": "How do I attach a time zone from the IANA database to a datetime?",
+      "rank": 1,
+      "correct": true,
+      "answer": "To attach a time zone from the IANA database to a datetime, you can pass a `tzinfo` object to the `datetime` constructor. This `tzinfo` object can be a concrete subclass of `tzinfo`, such as one derived from the `zoneinfo` module, which uses the IANA time zone database."
+    },
+    {
+      "question": "Which context manager ignores a specified exception?",
+      "rank": 1,
+      "correct": false,
+      "answer": "I don't know.\n\nThe provided context does not mention a context manager that ignores a specified exception."
+    },
+    {
+      "question": "How do I compare two sequences and get the differences in unified format?",
+      "rank": 1,
+      "correct": false,
+      "answer": "I don't know.\n\nThe provided context does not contain information on how to compare two sequences and get the differences in unified format. The context discusses methods for comparing sequences and computing similarity measures, but does not mention unified diffs or the `difflib` module for generating unified diffs."
+    },
+    {
+      "question": "Which statement is used to return values lazily from a function one at a time?",
+      "rank": 1,
+      "correct": false,
+      "answer": "A generator function is used to return values lazily from a function one at a time."
+    },
+    {
+      "question": "What happens to a default argument value that is a mutable list across function calls?",
+      "rank": 1,
+      "correct": true,
+      "answer": "A default argument value that is a mutable list (or any mutable object) is evaluated only once when the function definition is executed. This means that if the function modifies the object, the same mutable object is used for each call, which can lead to unexpected behavior. To avoid this, one way is to use a default factory function that creates a new instance of the mutable object for each call."
+    },
+    {
+      "question": "How do I create a virtual environment?",
+      "rank": 1,
+      "correct": true,
+      "answer": "To create a virtual environment, you can use the `venv` module by executing the command `python -m venv /path/to/new/virtual/environment`. This command creates the target directory (including parent directories as needed) and sets up the virtual environment with the necessary files and directories."
+    },
+    {
+      "question": "How do I write a unit test class and assert that two values are equal?",
+      "rank": 1,
+      "correct": true,
+      "answer": "To write a unit test class and assert that two values are equal, you can use the `assertEqual` method from the `unittest` module. This method tests whether the two provided values are equal. If they are not equal, the test will fail, and you can optionally provide a custom message for the failure. Additionally, if the types of the values are specific types (like list, tuple, dict, set, frozenset, or str), the method will call a type-specific equality function to generate a more useful error message."
+    }
+  ]
+}
