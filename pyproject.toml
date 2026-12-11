@@ -1,0 +1,6 @@
+[project]
+name = "rag-knowledge-assistant"
+version = "0.1.0"
+description = "Retrieval-augmented question answering over local documents"
+requires-python = ">=3.12"
+dependencies = []
