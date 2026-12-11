@@ -6,10 +6,14 @@ Question answering over local documents, using only free and open-source tools.
 
 ## Status
 - [x] Load and chunk documents
-- [ ] Embed and index with FAISS
+- [x] Embed and index with FAISS
 - [ ] Answer questions with a local LLM
 - [ ] FastAPI service
 - [ ] Evaluation: relevance and latency
 
+## Use
+    uv run python -m rag.index build <folder-of-txt-or-md>
+    uv run python -m rag.index search "your question"
+
 ## Test
-    python3.12 -m unittest
+    uv run python -m unittest
